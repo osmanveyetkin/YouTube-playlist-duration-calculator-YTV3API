@@ -147,6 +147,10 @@ src/
 
 MIT Lisansı - detaylar için [LICENSE](LICENSE) dosyasına bakın.
 
+## Geliştirme Araçları
+
+Bu proje [Antigravity](https://deepmind.google/) AI kodlama asistanı yardımıyla geliştirilmiştir.
+
 ---
 
 [Osman Yetkin](https://github.com/osmanveyetkin) tarafından yapıldı

@@ -147,6 +147,10 @@ src/
 
 MIT License - see [LICENSE](LICENSE) for details.
 
+## Built With
+
+This project was developed with the assistance of [Antigravity](https://deepmind.google/) AI coding assistant.
+
 ---
 
 Made by [Osman Yetkin](https://github.com/osmanveyetkin)
